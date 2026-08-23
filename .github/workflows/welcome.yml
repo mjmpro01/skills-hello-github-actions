@@ -22,3 +22,8 @@ jobs:
               repo: context.repo.repo,
               body: 'Welcome to the repository!'
             })
+
+jobs:
+  welcome:
+    name: Post welcome comment
+    runs-on: ubuntu-latest
